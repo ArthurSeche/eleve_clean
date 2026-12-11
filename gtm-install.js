@@ -14,7 +14,7 @@
 (function () {
   "use strict";
 
-  var DEFAULT_ID = "GTM-TN8FV9WX"; // conteneur du formateur
+  var DEFAULT_ID = "GTM-5VLK8G48"; // conteneur du formateur
   var KEY = "kop_gtm_id";
   var VALID = /^GTM-[A-Z0-9]{4,12}$/;
 
