@@ -134,4 +134,11 @@ shopHooks.purchase = function (data) {
     }
   });
 };
-
+/*  Code promo saisi (événement personnalisé) */
+shopHooks.couponApplied = function (data) {
+  dataLayer.push({
+    event: "coupon_applied",
+    coupon_code: data.coupon,
+    coupon_valid: data.valid ? "oui" : "non"
+  });
+};
